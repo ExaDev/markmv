@@ -1,3 +1,42 @@
+## [1.41.8](https://github.com/ExaDev/markmv/compare/v1.41.7...v1.41.8) (2026-11-30)
+
+### Bug Fixes
+
+- **deps:** apply aged security overrides ([4d35ef3](https://github.com/ExaDev/markmv/commit/4d35ef3b7db750568827cc7cd4214ff1bb284138))
+
+### Build System
+
+- **deps:** bump @modelcontextprotocol/sdk from 1.30.1 to 1.32.1 ([6518123](https://github.com/ExaDev/markmv/commit/6518123944626dc7bfc1f5466773641bf9ae22d5))
+- **deps:** bump commander from 15.0.0 to 15.1.0 ([67324ff](https://github.com/ExaDev/markmv/commit/67324ff639d90a4e170c85ab1e91f700049c431d))
+- **deps:** bump eslint ([fb01480](https://github.com/ExaDev/markmv/commit/fb014800256999acb73a1f2ecaef5f13014d7ff5))
+- **deps:** bump glob from 13.0.6 to 14.0.2 ([81942e7](https://github.com/ExaDev/markmv/commit/81942e7901e2440c2c3ddabfbe5152aa8a8eec18))
+- **deps:** bump globals from 17.12.0 to 17.13.0 ([a636852](https://github.com/ExaDev/markmv/commit/a6368522ae62e2b1f7a195044d5838b7becb08f5))
+- **deps:** bump globals from 17.13.0 to 17.14.0 ([66fa225](https://github.com/ExaDev/markmv/commit/66fa2252cbf775923b97697cdfbbc14410e08426))
+- **deps:** bump knip from 6.38.0 to 6.41.0 ([b9824a9](https://github.com/ExaDev/markmv/commit/b9824a9821912c27ba446424679913ff063b2e03))
+- **deps:** bump knip from 6.41.0 to 6.43.0 ([195a8ba](https://github.com/ExaDev/markmv/commit/195a8baefceeafe562149763eea6a92f4656dc85))
+- **deps:** bump knip from 6.43.0 to 6.44.1 ([f6ba57d](https://github.com/ExaDev/markmv/commit/f6ba57d2d73a1295475e3f6241cff1a0c2b4a8ab))
+- **deps:** bump knip from 6.44.2 to 6.45.1 ([c6e7490](https://github.com/ExaDev/markmv/commit/c6e7490d2a7d817b85bd63d6dca8c789312d1aa6))
+- **deps:** bump knip from 6.45.1 to 6.48.0 ([6e43bf9](https://github.com/ExaDev/markmv/commit/6e43bf98d4696030ecebfc966f155234f4fe88a5))
+- **deps:** bump node-html-parser ([5825154](https://github.com/ExaDev/markmv/commit/5825154cf3fd268077d26ff2200977d8058bbe8d))
+- **deps:** bump the patch-updates group across 1 directory with 3 updates ([28f8060](https://github.com/ExaDev/markmv/commit/28f80603ca8783de2348ecfa7996067323a6bc35))
+- **deps:** bump the patch-updates group across 1 directory with 7 updates ([b2bfacd](https://github.com/ExaDev/markmv/commit/b2bfacd3d8332e7d3dea2d342dd2c36cf9b56b55))
+- **deps:** bump the patch-updates group with 2 updates ([b5b456b](https://github.com/ExaDev/markmv/commit/b5b456ba64b755e01f43856147612cb8ee9af577))
+- **deps:** bump the patch-updates group with 2 updates ([3357fd6](https://github.com/ExaDev/markmv/commit/3357fd690d3f8bd1eaa1f7833abc138193b82dcf))
+- **deps:** bump the patch-updates group with 2 updates ([fbec196](https://github.com/ExaDev/markmv/commit/fbec196cf72e319005a6ce9c479084f8a69cd8a6))
+- **deps:** bump the patch-updates group with 4 updates ([bb5823f](https://github.com/ExaDev/markmv/commit/bb5823f5bb1d8acddea33934e5cf8fc0d563cdad))
+- **deps:** bump the testing-dependencies group across 1 directory with 2 updates ([0fb4b1f](https://github.com/ExaDev/markmv/commit/0fb4b1fe3cc8b2550f58ea431e5b1f7cbd31253d))
+- **deps:** bump the testing-dependencies group across 1 directory with 3 updates ([d070034](https://github.com/ExaDev/markmv/commit/d070034c7d3a040b000343977e205f1350b9b074))
+- **deps:** bump the testing-dependencies group across 1 directory with 5 updates ([f90aeb5](https://github.com/ExaDev/markmv/commit/f90aeb5791edc2893bb240480d7035d99610ab0b))
+- **deps:** bump the testing-dependencies group with 2 updates ([b23118d](https://github.com/ExaDev/markmv/commit/b23118db0276e31f7e319de9f9dd7628ad80e1c2))
+- **deps:** bump the testing-dependencies group with 2 updates ([4d75f11](https://github.com/ExaDev/markmv/commit/4d75f11da64a5b20a6a6d75bdcade0910a23d3ca))
+- **deps:** bump unist-util-visit from 5.1.0 to 5.2.0 ([38d4a46](https://github.com/ExaDev/markmv/commit/38d4a4661e99460208a1510bcfa745ae024e68f5))
+- **deps:** bump zod from 4.6.5 to 4.6.6 ([c46c06a](https://github.com/ExaDev/markmv/commit/c46c06a7569ffd8159461cd86b4b82f8e498008f))
+
+### Continuous Integration
+
+- **deps:** bump anchore/sbom-action ([57ca153](https://github.com/ExaDev/markmv/commit/57ca153b3fe547ba29371f98044eb0246415d524))
+- gate Dependabot auto-merge on the pull request author ([b709e7b](https://github.com/ExaDev/markmv/commit/b709e7bf6e276684aae1855794e8b5ffbebd338b))
+
 ## [1.41.7](https://github.com/ExaDev/markmv/compare/v1.41.6...v1.41.7) (2026-10-06)
 
 ### Continuous Integration
