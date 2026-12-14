@@ -35,7 +35,7 @@
     "@commitlint/cli": "^21.2.3",
     "@commitlint/config-conventional": "^21.2.3",
     "@commitlint/types": "^21.2.3",
-    "@eslint/json": "2.1.1",
+    "@eslint/json": "2.1.2",
     "@eslint/markdown": "8.0.3",
     "@exadev/eslint-config": "2.35.0",
     "@semantic-release/changelog": "^7.0.0",
