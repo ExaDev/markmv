@@ -38,7 +38,7 @@
     "@eslint/json": "2.1.2",
     "@eslint/markdown": "8.0.3",
     "@exadev/eslint-config": "2.35.0",
-    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/changelog": "^8.0.0",
     "@semantic-release/git": "^11.0.1",
     "@semantic-release/release-notes-generator": "14.1.1",
     "@types/jsdom": "^30.0.0",
