@@ -1,3 +1,24 @@
+## [1.41.9](https://github.com/ExaDev/markmv/compare/v1.41.8...v1.41.9) (2026-12-27)
+
+### Build System
+
+- **deps:** bump @commitlint/cli from 21.2.4 to 21.3.0 ([122405c](https://github.com/ExaDev/markmv/commit/122405c024f517a9abf37503f298366c5575a73b))
+- **deps:** bump @commitlint/types from 21.2.3 to 21.3.0 ([5943702](https://github.com/ExaDev/markmv/commit/594370236eb0770158b7ba83f1098c6c50412d99))
+- **deps:** bump globals from 17.14.0 to 17.15.0 ([a6dc9dc](https://github.com/ExaDev/markmv/commit/a6dc9dc677f0d434bf29d0feba7015bacd1835ee))
+- **deps:** bump knip from 6.48.0 to 6.49.0 ([be6f038](https://github.com/ExaDev/markmv/commit/be6f03896f45350f68f613b093f387ada5f68edb))
+- **deps:** bump knip from 6.49.0 to 6.53.0 ([b00c369](https://github.com/ExaDev/markmv/commit/b00c369f9398d0849aed17cfb015317870e4c390))
+- **deps:** bump lint-staged ([1f07e5a](https://github.com/ExaDev/markmv/commit/1f07e5a9243326767690674a07f8ebb0a1f27b20))
+- **deps:** bump lint-staged from 17.6.3 to 17.7.0 ([98b88cd](https://github.com/ExaDev/markmv/commit/98b88cd3385ffcc7fbabc715194eb99ac86cbb00))
+- **deps:** bump prettier ([565dd2f](https://github.com/ExaDev/markmv/commit/565dd2f3aae4e6c335e197508de9460a25167731))
+- **deps:** bump the patch-updates group with 3 updates ([c60550d](https://github.com/ExaDev/markmv/commit/c60550d2025237f86a455ae85a6dde260f39562d))
+- **deps:** bump the patch-updates group with 3 updates ([cd9f3a9](https://github.com/ExaDev/markmv/commit/cd9f3a9cbe3d1442c6528c36af1390101d810300))
+- **deps:** bump the testing-dependencies group across 1 directory with 4 updates ([3533f54](https://github.com/ExaDev/markmv/commit/3533f54c8daa133a49c37dc3e2707d5a7361e473))
+- **deps:** bump the testing-dependencies group with 3 updates ([2686009](https://github.com/ExaDev/markmv/commit/2686009e709a567e7a500c4d20f3567f2e1ace2a))
+
+### Continuous Integration
+
+- release bot-merged bumps on workflow_dispatch ([a3bf3d6](https://github.com/ExaDev/markmv/commit/a3bf3d62d2e3a3c294b74d57f47688c5eae869e8))
+
 ## [1.41.8](https://github.com/ExaDev/markmv/compare/v1.41.7...v1.41.8) (2026-11-30)
 
 ### Bug Fixes
