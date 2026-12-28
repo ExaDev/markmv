@@ -29,6 +29,11 @@ overrides:
   vite@>=7.0.0 <=7.3.6: ">=7.3.7"
   markdown-it@>=14.1.0 <14.3.3: ">=14.3.3"
   undici@>=8.0.0 <8.12.2: ">=8.12.2"
+  cross-spawn@>=7.0.0 <7.1.0: ">=7.1.0"
+  cross-spawn@>=7.0.4 <7.1.0: ">=7.1.0"
+  cross-spawn@>=7.0.0 <7.1.1: ">=7.1.1"
+  parse5@>=7.0.0 <8.1.1: ">=8.1.1"
+  es-toolkit@>=1.26.0 <1.53.1: ">=1.53.1"
 
 # Moved from .npmrc -- pnpm 11 restricts .npmrc to auth and registry settings; everything else lives here.
 nodeLinker: hoisted
